@@ -1,0 +1,3 @@
+<launch>
+    <node pkg="unit2_mapping" type="move_robot.py" name="move_robot_node" output="screen" />
+</launch>
