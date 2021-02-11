@@ -7,8 +7,8 @@ from geometry_msgs.msg import PoseWithCovarianceStamped, Pose
 robot_pose = Pose()
 
 def service_callback(request):
-    print "Robot Pose:"
-    print robot_pose
+    print("Robot Pose:")
+    print(robot_pose)
     return EmptyResponse() # the service Response class, in this case EmptyResponse
     #return MyServiceResponse(len(request.words.split())) 
     
